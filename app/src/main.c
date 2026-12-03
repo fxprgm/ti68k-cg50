@@ -29,7 +29,7 @@
 
 extern void m68ki_build_opcode_table(void);
 
-#define VERSION "0.1"
+#define VERSION "0.1.1"
 #define ROM_SIZE TI_FLASH_SIZE
 
 #define C_PANEL  C_RGB(4, 6, 10)
